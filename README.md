@@ -1,13 +1,13 @@
 <!-- ============================================================================
-  RAHAN S (rahan1506) — 3D Animated AI / ML & GenAI Engineer Profile README
+  RAHAN S (rahan1506) — AI / ML & GenAI Engineer Profile README
   Copy everything in this file into `README.md` of your `rahan1506/rahan1506` repo.
 ============================================================================ -->
 
-<!-- 3D Animated Hero Title + Non-Clipping Typing Subtitle -->
+<!-- HEADER BANNER SLOT: Paste your custom header banner image/GIF below when ready -->
+
+<!-- Animated Title & Non-Clipping Typing Subtitle -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="3D AI Robot" width="84" height="84" />
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=36&duration=4000&pause=2500&color=38BDF8&center=true&vCenter=true&width=720&height=58&lines=HEY+THERE%2C+I'M+RAHAN+S+%F0%9F%91%8B;AI+%2F+ML+%26+GENAI+ENGINEER" alt="Rahan S Title" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=36&duration=4000&pause=2500&color=38BDF8&center=true&vCenter=true&width=720&height=58&lines=HEY+THERE%2C+I%27M+RAHAN+S;AI+%2F+ML+%26+GENAI+ENGINEER" alt="Rahan S Title" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=A5B4FC&center=true&vCenter=true&width=780&height=42&lines=Production+RAG+Systems+%E2%80%A2+LangGraph+Agents+%E2%80%A2+MCP+Servers;PyTorch+%E2%80%A2+FastAPI+%E2%80%A2+Docker+%E2%80%A2+PostgreSQL+%2B+pgvector;B.Tech+AI+%26+Data+Science+(CGPA+8.9)+%E2%80%A2+250%2B+DSA+Solved" alt="Animated Role Subtitle" />
 </div>
@@ -33,39 +33,31 @@
 <!-- Animated Neon Wave Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-<br/>
+## ⚡ `whoami` — Engineering Identity
 
-<!-- Two-Column 3D Hero Showcase -->
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <h3>
-        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="28" align="absmiddle" alt="Technologist" />
-        &nbsp;Engineering Identity
-      </h3>
-      <ul>
-        <li>🎯 <b>Role:</b> AI / ML Engineer &amp; GenAI Systems Developer</li>
-        <li>🎓 <b>Education:</b> B.Tech in AI &amp; Data Science — <i>Saranathan College of Engineering</i> (<b>CGPA: 8.9</b>)</li>
-        <li>🧠 <b>Specializing In:</b> Production RAG, LangGraph Multi-Agent Workflows, MCP Servers &amp; End-to-End ML Deployment</li>
-        <li>🛡️ <b>Engineering Standard:</b> Evaluated with Ragas &amp; Langfuse, secured with OWASP LLM guardrails, shipped via Docker + FastAPI</li>
-        <li>⚡ <b>Problem Solving:</b> <b>250+ DSA Problems</b> solved across LeetCode &amp; NeetCode (Python &amp; Java)</li>
-        <li>📍 <b>Location:</b> Trichy, Tamil Nadu, India</li>
-      </ul>
-      <p align="center">
-        <i>"If it is not evaluated, containerized, and deployed — it does not count."</i>
-      </p>
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated Coding Workspace" />
-    </td>
-  </tr>
-</table>
+```python
+class RahanS:
+    def __init__(self):
+        self.role        = "AI / ML Engineer & GenAI Systems Developer"
+        self.education   = "B.Tech in AI & Data Science @ Saranathan College of Engineering (CGPA: 8.9)"
+        self.location    = "Trichy, Tamil Nadu, India"
+        self.core_focus  = [
+            "Production RAG Systems (Hybrid Search + Reranking + Evals)",
+            "Autonomous AI Agents (LangGraph, Tool Calling, MCP Servers)",
+            "End-to-End ML Pipelines (scikit-learn, PyTorch, FastAPI, Docker)",
+            "LLM Evaluation, Guardrails & Cloud Deployment (CI/CD)"
+        ]
+        self.dsa_status  = "250+ LeetCode / NeetCode Problems Solved (Python & Java)"
+
+    def motto(self):
+        return "If it is not evaluated, containerized, and deployed — it does not count."
+```
 
 <br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="30" align="absmiddle" alt="Tech Stack" /> 3D Tech Stack & AI Arsenal
+## 🧊 Tech Stack & AI Arsenal
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,java,fastapi,pytorch,sklearn,docker,postgres,mongodb,redis,git,github,githubactions,linux,aws,azure,vscode&perline=8" alt="Tech Stack Icons" />
@@ -92,7 +84,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" align="absmiddle" alt="Projects" /> Featured Projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
@@ -159,33 +151,23 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="30" align="absmiddle" alt="Analytics" /> Live GitHub & LeetCode Telemetry
+## 📈 GitHub Streak & LeetCode Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahan1506&theme=tokyonight" width="100%" alt="GitHub Contribution Profile Details" />
+  <img src="https://streak-stats.demolab.com?user=rahan1506&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=06b6d4&currStreakLabel=38bdf8" width="560" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rahan1506&theme=tokyonight" height="180" alt="GitHub Summary Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rahan1506&theme=tokyonight" height="180" alt="Repos Per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rahan1506&theme=tokyonight&utcOffset=5.5" height="180" alt="Productive Time" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=rahan1506&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=06b6d4&currStreakLabel=38bdf8" height="195" alt="GitHub Streak" />
-  &nbsp;
-  <img src="https://leetcard.jacoblin.cool/rahan1531?theme=dark&font=JetBrains%20Mono&ext=heatmap" height="195" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/rahan1531?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="560" alt="LeetCode Stats" />
 </div>
 
 <br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="30" align="absmiddle" alt="Credentials" /> Education & Verified Credentials
+## 🏆 Education & Verified Credentials
 
 <details open>
   <summary><b>🎓 Academic Record & Industry Certifications</b></summary>
@@ -206,9 +188,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-<!-- Clean Animated 3D Footer (Zero External Flaky SVG Dependencies) -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="42" alt="Idea" />
   <h3>Let's Build Intelligent Systems Together</h3>
   <p>
     <a href="mailto:rahan150610@gmail.com">
