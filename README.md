@@ -151,7 +151,7 @@ class RahanS:
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-## 📈 GitHub Streak & LeetCode Stats
+## 📈 GitHub Streak
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=rahan1506&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=06b6d4&currStreakLabel=38bdf8" width="560" alt="GitHub Streak" />
@@ -159,32 +159,10 @@ class RahanS:
 
 <br/>
 
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/rahan1531?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="560" alt="LeetCode Stats" />
-</div>
-
 <br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-## 🏆 Education & Verified Credentials
-
-<details open>
-  <summary><b>🎓 Academic Record & Industry Certifications</b></summary>
-  <br/>
-
-| Category | Credential / Program | Institution / Issuer | Highlights |
-| :--- | :--- | :--- | :--- |
-| **🎓 Degree** | **B.Tech in Artificial Intelligence & Data Science** | Saranathan College of Engineering, Trichy | `Sep 2024 – Present` · **CGPA: 8.9** |
-| **🏫 High School** | **Class 12 & Class 10** | BHEL Matric Higher Secondary School, Trichy | **91%** in Class 12 &amp; Class 10 |
-| **☁️ Cloud AI** | **Microsoft Azure Fundamentals (AZ-900)** | Microsoft | Cloud &amp; Azure architecture foundations |
-| **🤖 GenAI** | **Google AI Essentials &amp; Prompting Essentials** | Google (Coursera) | Applied AI &amp; prompt engineering |
-| **💻 Dev AI** | **GitHub Copilot Fundamentals** | Microsoft (Simplilearn) | AI-assisted software development |
-| **☕ Internship** | **Java Full Stack Development Internship** | T4TEQ Software Solutions, Trichy | End-to-end Java &amp; web engineering |
-
-</details>
-
-<br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
